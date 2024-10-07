@@ -2,74 +2,74 @@
 
 ## Week 1: Project Kick-off and Planning
 
-### Day 1-2: Team Reorganization and Goal Setting
-- **Task**: Conduct a team-wide meeting to reintroduce the project vision and set clear goals for v2.
-- **Role**: Project Manager
-- **Deadline**: End of Day 2
+### **Week 1**: Team Reorganization and Goal Setting
+- **Task**: Conduct a team-wide meeting to reignite project vision and set clear goals for v2.
+- **Deadline**: Starts from first meeting this week
 
-### Day 3-4: Skill Assessment and Task Assignment
-- **Task**: Assess team members' skills and interests, assign roles based on preferences.
+### **Week 1:** Skill Assessment and Task Assignment
+- **Task**: Assess team members' skills and interests, assign roles based on preferences. Explain the current approach for building chatbot using AI agents using LangGraph. Include tutorials on LangGraph and its implementation in chatbots.
 - **Role**: Project Manager & Tech Lead
-- **Deadline**: End of Day 4
+- **Deadline**: End of this Week
 
-### Day 5: Architecture Review and Planning
-- **Task**: Review current architecture, propose improvements for v2.
+### Architecture Review and Planning
+- **Task**: Review current architecture, propose improvements for v2. Explore alternative approaches if students want to built it from ground up, clearly explain the tech tasks that are needed to be done. 
+Tasks might include, but not limited to:
+1. **Complete LangGraph flow and connect to WhatsApp API**
+   * **Actions:**
+      * Complete LangGraph agentic framework & improve upon it
+      * Implement WhatsApp API integration with the LangGraph framework.
 - **Role**: Tech Lead & Backend Developer
-- **Deadline**: End of Day 5
+- **Deadline**: End of Week 1-2
 
-## Week 2: Core Development Sprint
+## **Week 2**: Core Development Sprint
 
-### Day 1-3: Enhanced NLP Model Integration
-- **Task**: Integrate improved NLP models for better understanding of user inputs.
-- **Role**: ML Engineer
-- **Deadline**: End of Day 3
+### Iterate on agentic flow
+- **Task**: Refine and optimize the LangGraph agentic framework. This includes:
+  * Improving agent decision-making processes
+  * Optimizing the overall flow of information and tasks between agents
+  * Implementing advanced features like memory and context management
+- **Role**: ML Engineering, AI engineering
+- **Deadline**: End of week 2
 
-### Day 2-4: Database Optimization
+### Week 3: Evals pipeline
+- **Task**: Improved accuracy and efficiency of the evaluation pipeline.
+- **Role**: ML Engineer & Backend Developer
+- **Deadline**: in parallel with week 2 & 3
+
+## Week 3: Database and UI Enhancements
+
+### Week 3:  Database Optimization
 - **Task**: Optimize database schema and queries for improved performance.
 - **Role**: Backend Developer
-- **Deadline**: End of Day 4
+- **Deadline**: End of Week 3
 
-### Day 3-5: UI/UX Enhancements
+### Week 3: UI/UX Enhancements
 - **Task**: Implement user interface improvements based on v1 feedback.
 - **Role**: Frontend Developer
-- **Deadline**: End of Day 5
+- **Deadline**: End of Week 3
 
-## Week 3: Feature Implementation
+## Week 4: Feature Implementation
 
-### Day 1-3: Multi-language Support
+###  Multi-language Support and voice support
 - **Task**: Implement support for multiple Indian languages.
-- **Role**: NLP Specialist & Backend Developer
-- **Deadline**: End of Day 3
-
-### Day 2-4: Personalization Engine
-- **Task**: Develop a system for personalizing responses based on user history.
-- **Role**: ML Engineer & Backend Developer
-- **Deadline**: End of Day 4
-
-### Day 3-5: Resource Recommendation System
-- **Task**: Create a system for recommending mental health resources.
-- **Role**: Backend Developer & Content Specialist
-- **Deadline**: End of Day 5
+- **Role**: Integrating APIs like Bhashini
+- **Deadline**: End of Week 4
 
 ## Week 4: Testing, Integration, and Launch Preparation
 
-### Day 1-2: Comprehensive Testing
+### Comprehensive Testing
 - **Task**: Conduct thorough testing of all new features and improvements.
 - **Role**: QA Specialist & All Developers
-- **Deadline**: End of Day 2
+- **Deadline**: End of Week 4
 
-### Day 3-4: Final Integration and Bug Fixes
+### Final Integration and Bug Fixes
 - **Task**: Integrate all components and address any identified issues.
 - **Role**: Tech Lead & All Developers
-- **Deadline**: End of Day 4
-
-### Day 5: Launch Preparation and Documentation
-- **Task**: Prepare launch materials, update documentation, and plan the rollout.
-- **Role**: Project Manager & Tech Lead
-- **Deadline**: End of Day 5
+- **Deadline**: End of Week 4-5
 
 ## Additional Notes:
-- Hold daily stand-up meetings to track progress and address blockers.
-- Encourage pair programming and code reviews to foster collaboration.
+I will:
+- Hold weekly stand-up meetings to track progress and address blockers. Here they can showcase their work and receive feedback.
 - Celebrate small wins and milestones throughout the process.
-- Consider implementing a points-based reward system for completed tasks.
+- Organise optional learning sessions on key technologies used in the project.
+- Maintain open communication channels and be readily available to address any concerns or questions from the team.
