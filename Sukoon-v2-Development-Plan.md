@@ -78,5 +78,5 @@ I will:
 1. https://github.com/langchain-ai/langchain-academy
 2. https://academy.langchain.com/ (official video based series)
 
-### How Langchain is being used in our project:
-<TBD>
+### How Langchain is being used in our project: 
+to-be-added
