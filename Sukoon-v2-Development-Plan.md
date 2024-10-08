@@ -73,3 +73,10 @@ I will:
 - Celebrate small wins and milestones throughout the process.
 - Organise optional learning sessions on key technologies used in the project.
 - Maintain open communication channels and be readily available to address any concerns or questions from the team.
+
+### Resources for learning Langgragh:
+1. https://github.com/langchain-ai/langchain-academy
+2. https://academy.langchain.com/ (official video based series)
+
+### How Langchain is being used in our project:
+<TBD>
