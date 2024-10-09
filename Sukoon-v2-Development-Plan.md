@@ -79,4 +79,17 @@ I will:
 2. https://academy.langchain.com/ (official video based series)
 
 ### How Langchain is being used in our project: 
-to-be-added
+Hey, we're using multi-agent system to provide supportive conversations and crisis intervention for students experiencing stress or mental health challenges. 
+The whole workflow works like this:
+
+1. User Query: The interaction begins with a user input, typically expressing their concerns or state of mind.
+
+2. Planner Agent: This agent analyzes the user's query to determine the appropriate response path. It acts something as a triage system, deciding whether the situation requires general support or more urgent intervention.
+
+3. Empathetic Conversational Agent: For non-crisis situations, this agent engages in supportive dialogue. It aims to provide relief for student stress through empathetic conversation. When needed, it can use a Retrieval-Augmented Generation (RAG) tool to access relevant information to enhance its responses.
+
+4. Suicide Prevention Agent: If the Planner Agent detects potential crisis indicators, it routes the conversation to this specialized agent. This agent is trained to apply crisis intervention techniques like QPR (Question, Persuade, Refer) and can direct users to professional help or suicide prevention resources.
+
+5. RAG Tool: This tool allows the Conversational Agent to retrieve and incorporate relevant information into its responses, enhancing the quality and specificity of support provided.
+
+This multi-agent approach ensures that users receive appropriate levels of support, from general stress relief to critical intervention, in a flexible and responsive manner.
